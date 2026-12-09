@@ -1,20 +1,20 @@
 {
-  "name": "bioregistry",
-  "package": "bioregistry",
-  "version": "1.0.0",
-  "title": "مكتبة bioregistry — مكتبة bioregistry للغة APL للغة APL",
-  "description": "مكتبة bioregistry للغة APL. كلمات عربية للغة APL تلف حزمة bioregistry.",
-  "entry": "bioregistry_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "bioregistry"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "bioregistry"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-bioregistry"
+ "name": "bioregistry",
+ "package": "bioregistry",
+ "version": "1.0.0",
+ "title": "مكتبة bioregistry للغة APL",
+ "description": "مكتبة bioregistry للغة APL. كلمات عربية للغة APL تلف حزمة bioregistry.",
+ "entry": "bioregistry_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "bioregistry"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "bioregistry"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-bioregistry"
 }
